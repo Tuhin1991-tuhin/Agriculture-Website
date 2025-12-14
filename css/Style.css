@@ -1,0 +1,195 @@
+/* home page start  */
+.imgsize{
+    height: 50px;
+    width: 20%;
+    margin-right: 10px;
+    border-radius: 50px;
+}
+.imgsize:hover{
+    opacity: 0.7;
+}
+
+.nav-item:hover{
+    background-color: cadetblue;
+ border-radius: 50px;
+
+}
+.h:hover{
+    background-color: beige;
+    border-radius: 50px;
+}
+/* banner start  */
+.bannerimg{
+  height:450px
+}
+
+
+/* banner end */
+/* ag info  */
+.infoimg{
+  width: 400px;
+  margin-left: 50px;
+  height: 100%;
+}
+.text{
+  text-align: justify;
+  border:2px solid cadetblue;
+}
+.text:hover{
+  /* background-color: aqua; */
+  color: #00180c;
+  
+}
+
+/* ag info  */
+
+/* Our Purpose Start  */
+ .Text1{
+   text-align: justify;
+  border:2px solid cadetblue;
+ }
+ .Text1:hover{
+   color: #00180c;
+ }
+/*Our Purpose End */
+
+
+/* <!-- Fafming Gudies start  -->
+     
+!-- Fafming Gudies end --*/
+
+.img5{
+  height: 300px;
+  width: 635px;
+}
+.img5:hover{
+  transition: 0.3s;
+  transform: none;
+}
+/* crop Detils */
+.img6{
+   height: 300px;
+  width: 750px;
+
+}
+/* crop Detils  */
+/* pest contral  */
+.img7{
+  height: 300px;
+  width: 300px;
+}
+/* pest contral  */
+.card:hover{
+  transform: translateY(-10px);
+  transition: .3s;
+}
+/* Home Page end  */
+
+/* farming Gudies start  */
+.img8{
+  height: 400px;
+  width: 100%;}
+  .imgmodal2{
+    height: 300px;
+    width: 480px;
+  }
+  .imgmodal3{
+    height: 300px;
+    width: 480px;
+
+  }
+/* farming Gudies end */
+/* catogori  */
+.imgcardimg{
+  height:600%;
+  width: 250px;
+}
+/* atogori  */
+/* crope details start  */
+.sectionimg{
+  width: 650px;
+  height: 320px;
+}
+/* crope details end */
+/* pest control  */
+.imgpest{
+  height: 350px;
+  width: 300px;
+}
+
+/* pest control  */
+/* contact page  */
+.divh:hover{
+  background-color: #0ee4d9;
+}
+/* contact page  */
+
+
+
+
+
+
+
+
+/* footer Start  */
+.footer {
+  background: #056b3a;
+  color: #100909;
+  padding: 40px 20px;
+  font-family: Arial, sans-serif;
+}
+
+.footer-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  justify-content: space-between;
+}
+
+.footer-col {
+  flex: 1;
+  min-width: 250px;
+  color: azure;
+}
+
+.footer-col h3 {
+  margin-bottom: 15px;
+  border-left: 4px solid #0ee4d9;
+  padding-left: 10px;
+}
+
+.footer-col p,
+.footer-col ul li {
+  color: #dcdcdc;
+  margin-bottom: 8px;
+}
+.footer-col1 ul li:hover{
+    color: #0ee4d9;
+
+}
+
+.footer-col ul {
+  list-style: none;
+  padding: 0;
+  
+}
+
+.footer-col ul li a {
+  color: #dcdcdc;
+  text-decoration: none;
+}
+
+.footer-col ul li a:hover {
+  color: #00c3ff;
+}
+
+.footer-bottom {
+  text-align: center;
+  margin-top: 30px;
+  /* border-top: 1px solid #333; */
+  padding-top: 15px;
+  font-size: 14px;
+  color: #0ee4d9;
+
+}
+/* Footer End  */
